@@ -1,9 +1,9 @@
 ## Solar systems:
 
 # Arguments
-'id' - list of ids of solar systems you want to get (used only for '/api/solar_system')
-'name' - name of solar system you want to get
-'region' - region id of solar system
+'id' - list of ids of solar systems you want to get (used only for '/api/solar_system').
+'name' - name of solar system you want to get.
+'region' - region id of solar system.
 
 **GET** /api/solar_system 
 - return list of all exists solar systems in database (arguments is filters of solar systems; argument 'name' can be list as 'id')
