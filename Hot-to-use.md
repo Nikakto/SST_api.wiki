@@ -1,7 +1,7 @@
 # Solar systems:
 
 Arguments:
-* 'id' - list of ids of solar systems you want to get (used only for '/api/solar_system')
+* 'id' - list of ids of solar systems you want to get (used only for '/api/solar_system'; comma is delimiter)
 * 'name' - name of solar system you want to get
 * 'region' - region id of solar system
 
