@@ -1,3 +1,19 @@
+# Regions
+
+Arguments:
+* 'id' - list of ids of regions you want to get (comma is delimiter)
+* 'name' - list of names of regions you want to get (comma is delimiter)
+
+***
+**GET** /api/region
+> return list of all exists regions in database (arguments is filters of regions)
+
+**GET** /api/region/<int:region_id>
+> return information about region. (arguments is filters)
+
+**POST** /api/region/<int:region_id>
+> create new region. Need arguments 'name'.
+
 # Solar systems:
 
 Arguments:
@@ -31,6 +47,32 @@ Arguments:
 
 **PUT** /api/solar_system/<int:solar_system_id>/signature
 > update signature in solar system with id=<solar_system_id>(Arguments is addition information. Always require codes. Can update only one signature per request)
+
+# Signature names:
+
+Arguments:
+* 'id' - id of signature name (comma is delimiter)
+* 'name' - english name of signature name (comma is delimiter)
+
+***
+**GET** /api/signature_name
+> return list of all known signature names (arguments is filters)
+
+**POST** /api/signature_name
+> create new signature name (All arguments is needed. Can create only one signature name per request)
+
+**PUT** /api/signature_name
+> update signature name with id (All arguments is needed. Can update only one signature name per request)
+
+# Signature types:
+
+Arguments:
+* 'id' - id of signature type(comma is delimiter)
+* 'name' - english name of signature type (comma is delimiter)
+
+***
+**GET** /api/signature_name
+> return list of all known signature types (arguments is filters)
 
 # How to use arguments
 Use it by writing '?' after API link and then '<argument>=<value>', use ampersant ('&') to set more then one argument.
